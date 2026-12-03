@@ -1,12 +1,12 @@
 # 🎵 AI SQL Assistant (Chinook)
 
 [![Python](https://img.shields.io/badge/python-blue.svg)](https://www.python.org/downloads/release/python-310/)
-![Build](https://github.com/ofoski/RAG-SQL-assistant/actions/workflows/python-app.yml/badge.svg)
+![Build](https://github.com/ofoski/AI-SQL-assistant/actions/workflows/python-app.yml/badge.svg)
 
 ### 🔍 At a glance
 - **Problem:** Translating natural-language questions into correct SQL queries  
 - **Solution:** Schema-aware Retrieval-Augmented Generation (RAG) pipeline using SentenceTransformers embeddings and FAISS similarity search over SQLite database schemas  
-- **Outcome:** 100% execution accuracy on a curated evaluation set of reference SQL queries  
+- **Outcome:** 100% execution accuracy on 5 benchmark questions (easy, medium and hard)  
 - **Stack:**  
 ![RAG](https://img.shields.io/badge/RAG-0F766E)
 ![GenAI](https://img.shields.io/badge/GenAI-7C3AED)
@@ -41,8 +41,8 @@ A schema-aware **Retrieval-Augmented Generation (RAG)** SQL assistant that conve
 
 ### 1) Clone the repo
 ```powershell
-git clone https://github.com/ofoski/RAG-SQL-assistant.git
-cd RAG-SQL-assistant
+git clone https://github.com/ofoski/AI-SQL-assistant.git
+cd AI-SQL-assistant
 ```
 
 ### 2) Create and activate a virtual environment
